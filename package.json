@@ -1,0 +1,11 @@
+{
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.5.2"
+  },
+  "scripts": {
+    "play:open-mode": "npx playwright test --workers=2 --headed",
+    "play:headless": "npx playwright test --workers=2"
+  }
+}
